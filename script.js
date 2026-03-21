@@ -1,6 +1,17 @@
 // --- 1. BASE DE DATOS DEL CINE CLUB ---
 const peliculas = [
     {
+        titulo: "Happy ",
+        poster: "https://image.tmdb.org/t/p/original/E3dPHPJigkXwuiE0n1vzz0se8a.jpg",
+        backdrop: "https://assets.vogue.com/photos/68853babe0c5962451c3bfdf/4:3/w_2560%2Cc_limit/HG2_20241002_23163_R2.jpeg",
+        deskdrop: "https://people.com/thmb/bKHGqF98UNzbSxzUtI3jvg_RTic=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/adam-sandler-happy-gilmore-2-072925-1-f3e248d5cf50458f9e7d3d5ed4e375aa.jpg",
+        estado: "vista",
+        sugiere: "Claudia",
+        fecha: "2026-03-20",
+        rating: 3,
+        anecdota: "La película que más pausamos gracias a los ministeriales.",
+    },
+    {
         titulo: "Zoolander",
         poster: "https://m.media-amazon.com/images/M/MV5BODI4NDY2NDM5M15BMl5BanBnXkFtZTgwNzEwOTMxMDE@._V1_FMjpg_UX1000_.jpg",
         backdrop: "https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p28447_p_v8_ax.jpg",
