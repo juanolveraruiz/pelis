@@ -1,7 +1,7 @@
 // --- 1. BASE DE DATOS DEL CINE CLUB ---
 const peliculas = [
     {
-        titulo: "Happy ",
+        titulo: "Happy Gilmore 2",
         poster: "https://image.tmdb.org/t/p/original/E3dPHPJigkXwuiE0n1vzz0se8a.jpg",
         backdrop: "https://assets.vogue.com/photos/68853babe0c5962451c3bfdf/4:3/w_2560%2Cc_limit/HG2_20241002_23163_R2.jpeg",
         deskdrop: "https://people.com/thmb/bKHGqF98UNzbSxzUtI3jvg_RTic=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/adam-sandler-happy-gilmore-2-072925-1-f3e248d5cf50458f9e7d3d5ed4e375aa.jpg",
