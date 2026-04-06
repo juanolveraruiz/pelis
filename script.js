@@ -1,6 +1,17 @@
 // --- 1. BASE DE DATOS DEL CINE CLUB ---
 const peliculas = [
     {
+        titulo: "Otro Viernes de Locos",
+        poster: "https://m.media-amazon.com/images/M/MV5BNzdkODMxYWUtMTJkNC00MTY0LTg2ZTctZjk5ZjkxNWZlMWZkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        backdrop: "https://m.media-amazon.com/images/M/MV5BNzdkODMxYWUtMTJkNC00MTY0LTg2ZTctZjk5ZjkxNWZlMWZkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        deskdrop: "https://es.hollywoodreporter.com/wp-content/uploads/2025/08/Critica-Otro-viernes-de-locos-Freakier-Friday.jpg",
+        estado: "vista",
+        sugiere: "Marisela",
+        fecha: "2026-03-20",
+        rating: 3,
+        anecdota: "",
+    },
+    {
         titulo: "Happy Gilmore 2",
         poster: "https://image.tmdb.org/t/p/original/E3dPHPJigkXwuiE0n1vzz0se8a.jpg",
         backdrop: "https://assets.vogue.com/photos/68853babe0c5962451c3bfdf/4:3/w_2560%2Cc_limit/HG2_20241002_23163_R2.jpeg",
