@@ -1,6 +1,17 @@
 // --- 1. BASE DE DATOS DEL CINE CLUB ---
 const peliculas = [
     {
+        titulo: "La La Land",
+        poster: "https://i.pinimg.com/1200x/31/36/29/31362965af3b89381042320b9e6c2b8c.jpg",
+        backdrop: "https://i.pinimg.com/1200x/a2/26/f4/a226f4122de52de8b81c271610649f3a.jpg",
+        deskdrop: "https://media.newyorker.com/photos/59097c742179605b11ad90e2/master/pass/Brody-La-La-Land.jpg",
+        estado: "vista",
+        sugiere: "Luis",
+        fecha: "2026-04-17",
+        rating: 4,
+        anecdota: "",
+    },
+    {
         titulo: "Otro Viernes de Locos",
         poster: "https://m.media-amazon.com/images/M/MV5BNzdkODMxYWUtMTJkNC00MTY0LTg2ZTctZjk5ZjkxNWZlMWZkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
         backdrop: "https://m.media-amazon.com/images/M/MV5BNzdkODMxYWUtMTJkNC00MTY0LTg2ZTctZjk5ZjkxNWZlMWZkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
