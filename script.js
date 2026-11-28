@@ -1,6 +1,17 @@
 // --- 1. BASE DE DATOS DEL CINE CLUB ---
 const peliculas = [
     {
+        titulo: "La Empleada",
+        poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxCxI8J_ag-fUtZ4NHT1y3N0QqNtmjjP_pZyI08ukpuKX4Fa2LFdoO-MOU&s=10",
+        backdrop: "https://m.media-amazon.com/images/S/pv-target-images/01aee6c42feb2f940d67074a9159fa51a647292194dee50889ae80ca2756ad69.jpg",
+        deskdrop: "https://www.mercurynews.com/wp-content/uploads/2025/12/SJM-L-HOUSEMAID-1218-03.jpg",
+        estado: "vista",
+        sugiere: "Claudia",
+        fecha: "2026-06-11",
+        rating: 4,
+        anecdota: "",
+    },
+    {
         titulo: "La La Land",
         poster: "https://i.pinimg.com/1200x/31/36/29/31362965af3b89381042320b9e6c2b8c.jpg",
         backdrop: "https://i.pinimg.com/1200x/a2/26/f4/a226f4122de52de8b81c271610649f3a.jpg",
