@@ -102,7 +102,7 @@ const peliculas = [
     {
         titulo: "Your Name",
         poster: "https://m.media-amazon.com/images/M/MV5BMTIyNzFjNzItZmQ1MC00NzhjLThmMzYtZjRhN2Y3MmM2OGQyXkEyXkFqcGc@._V1_.jpg",
-        backdrop: "https://pics.filmaffinity.com/Your_Name-406681275-large.jpg",
+        backdrop: "https://i.pinimg.com/736x/e6/38/0d/e6380d94b9a72ddcec28e1fc883120fc.jpg",
         deskdrop: "https://occ-0-8407-2219.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABdlfYwRPNsJggmpXt-_Kxbz0mdrQuqgAiCDRJuk8CdyQn3WTwb6Iu2wa-q8atqR2O2wjzjmF02Hy6p_xwHXO5r-LfqyKcCyhGhnA.jpg?r=6ad",
         estado: "vista",
         sugiere: "Alan & Juan",
