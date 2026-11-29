@@ -1,6 +1,17 @@
 // --- 1. BASE DE DATOS DEL CINE CLUB ---
 const peliculas = [
     {
+        titulo: "Mickey 17",
+        poster: "https://i.pinimg.com/736x/b8/f5/ea/b8f5eafb1092c9b7223da0f5d6988053.jpg",
+        backdrop: "https://m.media-amazon.com/images/S/pv-target-images/6cfe2ef67369b101f51e761ba36fe372cd846b688a6a6213ae9882c96e345a7c._UR2000,3000_.jpg",
+        deskdrop: "https://weliveentertainment.com/wp-content/uploads/2025/03/mickey-17-5.jpg",
+        estado: "vista",
+        sugiere: "Susi",
+        fecha: "2026-11-27",
+        rating: 5,
+        anecdota: "",
+    },
+    {
         titulo: "La Empleada",
         poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxCxI8J_ag-fUtZ4NHT1y3N0QqNtmjjP_pZyI08ukpuKX4Fa2LFdoO-MOU&s=10",
         backdrop: "https://m.media-amazon.com/images/S/pv-target-images/01aee6c42feb2f940d67074a9159fa51a647292194dee50889ae80ca2756ad69.jpg",
